@@ -1,4 +1,3 @@
-
 <svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
@@ -43,3 +42,4 @@ Hey, I'm Aruuu 👋
 💻 Aspiring Software Developer
 🚀 Building useful projects for students
 🌱 Exploring programming, technology and creative ideas
+
