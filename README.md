@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./aruuu-banner.png" width="100%" alt="Aruuu Developer Banner">
+  <img src="./bnr.png" width="100%" alt="Aruuu Developer Banner">
 </p>
 <!-- ANIMATED HEADER -->
 ![Animated Header](./header.svg)
