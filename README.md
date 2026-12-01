@@ -53,3 +53,49 @@ I love building useful projects, exploring new technologies and turning creative
 <p align="center">
   Building • Learning • Innovating
 </p>
+<h2 align="center">🚀 Featured Projects</h2>
+
+<h3>📚 Student Tools</h3>
+
+<p>
+  A student-focused web platform designed to make everyday academic
+  tasks easier, faster, and more accessible. The project brings
+  useful student utilities together in one place with a simple
+  and user-friendly interface.
+</p>
+
+<p><b>✨ Key Highlights</b></p>
+
+<ul>
+  <li>Useful tools for everyday student activities.</li>
+  <li>Simple and accessible user interface.</li>
+  <li>Designed for a smooth browsing experience.</li>
+  <li>Accessible directly through a web browser.</li>
+</ul>
+
+<p><b>🛠️ Technologies</b></p>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+<p>
+  <a href="https://aruuuverse-lgtm.github.io/Student---Tools/">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-00C7B7?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/aruuuverse-lgtm/Student---Tools">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<h3>💡 More Projects Coming Soon</h3>
+
+<p>
+  Continuously experimenting, learning, and building new things.
+  More projects will be added as my development journey progresses.
+</p>
